@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hey Rohuuu</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background:
+        radial-gradient(circle at 15% 25%, #fff176 0 7%, transparent 8%),
+        radial-gradient(circle at 80% 70%, #ff9fb2 0 6%, transparent 7%),
+        linear-gradient(135deg, #b8f2e6, #c9b6ff);
+      overflow: hidden;
+    }
+
+    .card {
+      width: 82%;
+      max-width: 430px;
+      padding: 35px 24px;
+      background: #fffdf2;
+      border: 5px solid #3b4cca;
+      border-radius: 28px;
+      box-shadow: 0 10px 0 #263238;
+    }
+
+    .falling-name {
+      font-size: 30px;
+      font-weight: bold;
+      color: #e85d7f;
+      animation: fallAndBounce 2.2s ease-out forwards;
+    }
+
+    @keyframes fallAndBounce {
+      0% {
+        transform: translateY(-100vh) rotate(-12deg);
+        opacity: 0;
+      }
+
+      60% {
+        transform: translateY(25px) rotate(5deg);
+        opacity: 1;
+      }
+
+      75% {
+        transform: translateY(-15px) rotate(-3deg);
+      }
+
+      90% {
+        transform: translateY(7px) rotate(2deg);
+      }
+
+      100% {
+        transform: translateY(0) rotate(0);
+      }
+    }
+
+    .emojis {
+      font-size: 34px;
+      margin: 25px 0;
+    }
+
+    .arrow {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 15px 24px;
+      background: #ffcb05;
+      color: #263238;
+      border: 3px solid #263238;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 28px;
+      animation: pulse 1.2s infinite;
+    }
+
+    @keyframes pulse {
+      50% { transform: scale(1.12); }
+    }
+
+    .hint {
+      font-size: 12px;
+      color: #666;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="falling-name">hey rohuuu bangaram 💕</div>
+
+    <div class="emojis">🥺 💗 🦎 ✨</div>
+
+    <p>Something important is waiting for you...</p>
+
+    <a class="arrow" href="page3.html">→</a>
+
+    <div class="hint">click the arrow button</div>
+  </div>
+</body>
+</html>
